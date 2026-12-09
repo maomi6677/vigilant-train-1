@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-08T06:23:26.918Z",
+  "updatedAt": "2026-12-09T11:48:35.022Z",
   "points": [
+    {
+      "date": "2026-12-03",
+      "provider": "sci99",
+      "total": 1017.81,
+      "yoyDelta": 293.43,
+      "yoyPct": 40.51,
+      "lastYear": 724.38,
+      "evidence": "根据 卓创资讯 统计，截至12月3日，全国 苹果 库存量约1017.81万吨，较去年同期增加293.43万吨，增幅40.51%，冷库库存创下近五年新高，突破1000万吨大关，山东产区部分冷库仍有少量果农货入库。",
+      "sourceTitle": "“五连阴”，这一品种多头逻辑被证伪？",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950025558.html",
+      "sourceMedia": "期货日报",
+      "collectedAt": "2026-12-09T11:48:35.022Z"
+    },
     {
       "date": "2026-12-02",
       "provider": "mysteel",
@@ -77,7 +90,7 @@
       "sourceTitle": "苹果周报：冷库入库量大增 苹果期货触底反弹",
       "sourceUrl": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847335987679/index.phtml",
       "sourceMedia": "银河期货 · 新浪财经研报",
-      "collectedAt": "2026-12-08T06:23:26.918Z"
+      "collectedAt": "2026-12-09T11:48:35.022Z"
     }
   ]
 }

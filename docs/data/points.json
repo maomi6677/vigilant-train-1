@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-09T19:11:53.165Z",
+  "updatedAt": "2026-12-10T14:41:11.925Z",
   "points": [
+    {
+      "date": "2026-12-09",
+      "provider": "unknown",
+      "total": 975.35,
+      "evidence": "（国家粮食和物资储备 数据中心 ） 苹果 ： 截至2026年12月9日，全国主产区 苹果 冷库库存量为975.35万吨，较上周减少4.94万吨。",
+      "sourceTitle": "午盘播报 12月10日 周四",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952154472.html",
+      "sourceMedia": "东方财富研究中心",
+      "collectedAt": "2026-12-10T14:41:11.925Z"
+    },
     {
       "date": "2026-12-03",
       "provider": "sci99",
@@ -90,7 +100,7 @@
       "sourceTitle": "苹果周报：冷库入库量大增 苹果期货触底反弹",
       "sourceUrl": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847335987679/index.phtml",
       "sourceMedia": "银河期货 · 新浪财经研报",
-      "collectedAt": "2026-12-09T19:11:53.165Z"
+      "collectedAt": "2026-12-10T14:41:11.925Z"
     }
   ]
 }

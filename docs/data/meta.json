@@ -1,16 +1,16 @@
 {
   "title": "苹果入库数据",
   "subtitle": "全国主产区冷库库存 · 周度跟踪",
-  "updatedAt": "2026-12-18T10:50:37.177Z",
+  "updatedAt": "2026-12-18T11:29:56.533Z",
   "latestDate": "2026-12-17",
   "seasonStart": "2026-09-01",
   "seasonLabel": "2026/27",
   "totalPoints": 12,
   "newPoints": 0,
   "manualPoints": 1,
-  "scanned": 1,
-  "fetched": 1,
-  "failed": 0,
+  "scanned": 3,
+  "fetched": 2,
+  "failed": 1,
   "queries": [
     "苹果 冷库库存",
     "苹果 入库量"
@@ -24,8 +24,8 @@
   "searchErrors": [
     "苹果 冷库库存 第 1 页：fetch failed",
     "苹果 冷库库存 第 2 页：fetch failed",
-    "苹果 冷库库存 第 3 页：fetch failed",
     "苹果 冷库库存 第 4 页：fetch failed",
-    "苹果 入库量 第 1 页：fetch failed"
+    "苹果 入库量 第 2 页：fetch failed",
+    "苹果 入库量 第 3 页：fetch failed"
   ]
 }

@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T11:49:39.215Z",
+  "updatedAt": "2026-12-18T05:42:22.237Z",
   "articles": [
+    {
+      "title": "东方财富期货早餐 12月18日 周五",
+      "url": "https://finance.eastmoney.com/a/202612173958158377.html",
+      "media": "东方财富研究中心",
+      "publishedAt": "2026-12-17T23:40:12.000Z",
+      "points": 1,
+      "collectedAt": "2026-12-18T05:42:22.237Z"
+    },
     {
       "title": "午盘播报 12月17日 周四",
       "url": "https://finance.eastmoney.com/a/202612173957806175.html",
@@ -15,7 +23,7 @@
       "media": "瑞达期货",
       "publishedAt": "2026-12-15T01:05:27.000Z",
       "points": 1,
-      "collectedAt": "2026-12-17T11:49:39.215Z"
+      "collectedAt": "2026-12-18T05:42:22.237Z"
     },
     {
       "title": "午盘播报 12月10日 周四",

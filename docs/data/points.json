@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:58:18.628Z",
+  "updatedAt": "2026-12-21T05:59:17.139Z",
   "points": [
     {
       "date": "2026-12-17",
@@ -13,13 +13,13 @@
     },
     {
       "date": "2026-12-16",
-      "provider": "unknown",
+      "provider": "mysteel",
       "total": 970.39,
-      "evidence": "（隆众资讯） 苹果 ： 截至12月16日，全国主产区 苹果 冷库库存量为970.39万吨，较上周减少4.97万吨。",
-      "sourceTitle": "午盘播报 12月17日 周四",
-      "sourceUrl": "https://finance.eastmoney.com/a/202612173957806175.html",
-      "sourceMedia": "东方财富研究中心",
-      "collectedAt": "2026-12-17T06:41:19.190Z"
+      "evidence": "据Mysteel统计，截至2026年12月16日，全国主产区 苹果 冷库库存量为970.39万吨，较上周减少4.97万吨。",
+      "sourceTitle": "农产品 | 棕榈油：短期盘面受外盘减产题材支撑",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960007897.html",
+      "sourceMedia": "瑞达期货",
+      "collectedAt": "2026-12-21T05:59:17.139Z"
     },
     {
       "date": "2026-12-10",
@@ -130,7 +130,7 @@
       "sourceTitle": "苹果周报：冷库入库量大增 苹果期货触底反弹",
       "sourceUrl": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847335987679/index.phtml",
       "sourceMedia": "银河期货 · 新浪财经研报",
-      "collectedAt": "2026-12-20T10:58:18.628Z"
+      "collectedAt": "2026-12-21T05:59:17.139Z"
     }
   ]
 }
